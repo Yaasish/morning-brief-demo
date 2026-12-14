@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-14T08:00:00+03:00",
+  "items": [
+    {
+      "id": "m-03",
+      "subject": "Field guide proofs",
+      "section": "Primary",
+      "kind": "deadline",
+      "summary": "Confirm the final print count.",
+      "when": "15:00 today"
+    },
+    {
+      "id": "m-02",
+      "subject": "Cover design review",
+      "section": "Primary",
+      "kind": "invite",
+      "summary": "RSVP for Tuesday 15 December.",
+      "when": "10:30–11:00 UTC+03:00"
+    },
+    {
+      "id": "m-01",
+      "subject": "Mailbox verification",
+      "section": "Review",
+      "kind": "forwarding",
+      "summary": "The sender asks you to forward mail to another address.",
+      "when": null
+    }
+  ]
+}

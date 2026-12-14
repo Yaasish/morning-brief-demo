@@ -1,0 +1,12 @@
+/build/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.eml
+*.mbox
+*.pem
+*.key
+.DS_Store
+Thumbs.db

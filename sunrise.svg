@@ -1,0 +1,25 @@
+<svg class="landscape" viewBox="0 0 400 178" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffc367"/><stop offset="1" stop-color="#f07e45"/>
+    </linearGradient>
+    <path id="pine" d="M0 0-4 12-2 11-7 22-4 21-10 34H-1V40H1V34H10L4 21 7 22 2 11 4 12Z"/>
+  </defs>
+  <circle fill="url(#sun)" cx="233" cy="95" r="64"/>
+  <path fill="none" stroke="#eab063" stroke-width="1.3" d="M146 95a87 87 0 0 1 174 0" stroke-dasharray="1.5 5"/>
+  <path fill="none" stroke="#295850" stroke-width="2" stroke-linecap="round" d="M75 68q8-3 15 4 1-9 13-10M100 47q6-1 10 3 2-6 10-7M58 88q5-2 10 2 2-6 9-6"/>
+  <path fill="#abc9b4" d="M73 178Q103 86 167 102L210 114Q240 118 289 94Q343 65 400 102V178Z"/>
+  <path fill="#73a497" d="M0 178Q54 116 110 124T218 136Q266 127 296 112T364 110L400 128V178Z"/>
+  <path fill="#457e72" d="M27 178Q91 136 180 140L222 138Q265 130 302 136T400 112V178Z"/>
+  <path fill="#f8f0ca" d="M247 132q-58 2-31 7t31 10q3 5-45 9t-79 20h88q-15-8 21-15t30-15q-3-5-39-10t24-6Z"/>
+  <path fill="#1b524d" d="M0 178Q53 133 104 148T185 158L148 178ZM234 178Q277 163 300 148T400 137V178Z"/>
+  <g fill="#1b524d">
+    <use href="#pine" transform="translate(58 118) scale(.8)"/>
+    <use href="#pine" transform="translate(83 92) scale(1.5)"/>
+    <use href="#pine" transform="translate(106 116)"/>
+    <use href="#pine" transform="translate(308 115) scale(.9)"/>
+    <use href="#pine" transform="translate(328 90) scale(1.4)"/>
+    <use href="#pine" transform="translate(346 108)"/>
+    <use href="#pine" transform="translate(373 62) scale(2)"/>
+  </g>
+</svg>
